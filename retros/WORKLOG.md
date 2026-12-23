@@ -156,8 +156,7 @@
 - 14-delta App Server probe는 통합 경로 선택의 사전 증거이고, OfficeAgent 전체
   Uvicorn SSE 17-delta 영수증은 뒤의 `e838cc7` 역사적 실행과 구분한다.
 - SQLite는 document metadata·answer cache·dependency, Chroma는 chunk·embedding·
-  retrieval metadata를 소유한다. 당시 구현 속도에 집중해 이 기본 구조를 내 말로
-  설명하지 못한 점을 회고 보완에 솔직히 남겼다.
+  retrieval metadata를 소유한다.
 
 ### AI 보조와 증거 경계
 
@@ -172,8 +171,7 @@
 ### 목표
 
 - 7월 29일 cache 보완 이후의 code와 모든 Markdown을 cold review·fact check한다.
-- 지원자가 면접에서 설명할 수 있도록 과장된 evidence 의미와 backend 경계를
-  바로잡는다.
+- 과장된 evidence 의미와 backend 경계를 바로잡는다.
 - 현재 작업을 code·test·문서·회고가 함께 있는 한 개의 MECE 묶음으로 검증한다.
 
 ### Cold review에서 발견하고 고친 것
@@ -216,8 +214,7 @@
   ingest/query race, identical miss single-flight, 실제 한국어 검색 품질, citation
   entailment는 해결·검증하지 않았다.
 - Codex가 cold review orchestration, defect 분석, code/test/doc 초안과 fact check를
-  보조했다. 지원자는 면접용 local 학습서로 각 owner 함수·입력·출력·실패 경계를
-  다시 공부하고, 이해하지 못한 결정을 독자적으로 내렸다고 주장하지 않는다.
+  보조했다.
 
 ## 2026-07-30 — V2 G0 재개와 저장소 전환 설계
 
@@ -562,10 +559,9 @@
 
 ### Why
 
-- 자동 KPT는 commit별 과정 증거지만 지원자가 실제로 code path와 trade-off를
-  이해했다는 증거는 아니다.
+- 자동 KPT는 commit별 과정 증거이고, code path와 trade-off는 따로 적어야 한다.
 - 기존 회고 13건 중 7건과 새 structured-output 회고 1건의 `직접 보완`이 안내
-  comment만 남아 있어, 면접에서 현재 상태와 역사적 Try를 혼동할 위험이 있었다.
+  comment만 남아 있어, 현재 상태와 역사적 Try를 혼동할 위험이 있었다.
 
 ### What
 
